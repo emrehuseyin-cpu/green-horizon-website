@@ -119,42 +119,42 @@
     "id": "act-conference-ro",
     "number": "8",
     "date": "17 July 2026",
-    "title": "Dissemination Conference",
+    "title": "Dissemination Event",
     "place": "Romania",
     "participants": "20",
     "description": "Asociația Empower Plus hosted the national dissemination event where youth-created documentary films and the Green Horizon photo exhibition were presented to local community members, educators, and stakeholders.",
     "photo": {
       "file": "assets/activities/a7-conferences-ro/photo-1.jpg",
-      "alt": "Dissemination conference in Romania showcasing youth climate documentaries and photo exhibition",
-      "caption": "Dissemination conference in Romania (17 July 2026)"
+      "alt": "Dissemination event in Romania showcasing youth climate documentaries and photo exhibition",
+      "caption": "Dissemination event in Romania (17 July 2026)"
     }
   },
   {
     "id": "act-conference-tr",
     "number": "9",
     "date": "22 July 2026",
-    "title": "Dissemination Conference",
+    "title": "Dissemination Event",
     "place": "Mersin, Türkiye",
     "participants": "20",
-    "description": "IESA organized the dissemination conference in Mersin, showcasing the project results, screening the documentary short films, and exhibiting photographs of local climate challenges to community stakeholders.",
+    "description": "IESA organized the national dissemination event in Mersin, showcasing the project results, screening the documentary short films, and exhibiting photographs of local climate challenges to community stakeholders.",
     "photo": {
       "file": "assets/activities/a7-conferences-tr/photo-1.jpg",
-      "alt": "Screening of youth climate documentaries at the dissemination conference in Mersin, Türkiye",
-      "caption": "Dissemination conference in Mersin, Türkiye (22 July 2026)"
+      "alt": "Screening of youth climate documentaries at the dissemination event in Mersin, Türkiye",
+      "caption": "Dissemination event in Mersin, Türkiye (22 July 2026)"
     }
   },
   {
     "id": "act-conference-de",
     "number": "10",
     "date": "25 July 2026",
-    "title": "Dissemination Conference",
+    "title": "Dissemination Event",
     "place": "Germany",
     "participants": "20",
     "description": "Integrational e.V. presented the final project results, screening the youth documentaries and displaying the photography collection to local youth leaders, educators, and community representatives.",
     "photo": {
       "file": "assets/activities/a7-conferences-de/photo-1.jpg",
-      "alt": "Participants and stakeholders gathered at the dissemination conference in Germany",
-      "caption": "Dissemination conference in Germany (25 July 2026)"
+      "alt": "Participants and stakeholders gathered at the dissemination event in Germany",
+      "caption": "Dissemination event in Germany (25 July 2026)"
     }
   },
   {
