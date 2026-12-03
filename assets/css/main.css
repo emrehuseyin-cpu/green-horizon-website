@@ -1372,30 +1372,30 @@ body {
   pointer-events: none;
 }
 
-/* Subtle Ambient Overlay (No Photo Explanations) */
+/* Subtle Ambient Overlay (No Photo Explanations or Dates) */
 .gallery-item-overlay {
   position: absolute;
   inset: 0;
   z-index: 2;
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.08) 0%,
-    transparent 45%,
-    rgba(7, 16, 12, 0.45) 100%
+    rgba(0, 0, 0, 0.05) 0%,
+    transparent 55%,
+    rgba(7, 16, 12, 0.28) 100%
   );
   display: flex;
   align-items: flex-end;
-  justify-content: space-between;
-  padding: 1rem 1.15rem;
+  justify-content: flex-end;
+  padding: 1rem;
   transition: background 0.3s ease;
 }
 
 .gallery-item-card:hover .gallery-item-overlay {
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.12) 0%,
-    rgba(7, 16, 12, 0.08) 40%,
-    rgba(7, 16, 12, 0.58) 100%
+    rgba(0, 0, 0, 0.08) 0%,
+    rgba(7, 16, 12, 0.05) 45%,
+    rgba(7, 16, 12, 0.42) 100%
   );
 }
 

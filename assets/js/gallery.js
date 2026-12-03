@@ -53,9 +53,6 @@ function renderGalleryItems(grid, items) {
         <img class="gallery-item-thumb" src="${item.file}" alt="${item.category ? `${item.category} photo` : 'Green Horizon photo'}" loading="lazy" decoding="async">
         <span class="gallery-item-badge">${item.category}</span>
         <div class="gallery-item-overlay">
-          <div class="gallery-item-overlay-content">
-            ${item.date ? `<span class="gallery-item-date">${item.date}</span>` : ''}
-          </div>
           <div class="gallery-zoom-button" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="11" cy="11" r="7"></circle>
@@ -154,9 +151,6 @@ function initHomepageGalleryStrip() {
             <img class="gallery-item-thumb" src="${item.file}" alt="${item.category ? `${item.category} photo` : 'Green Horizon photo'}" loading="lazy" decoding="async">
             <span class="gallery-item-badge">${item.category}</span>
             <div class="gallery-item-overlay">
-              <div class="gallery-item-overlay-content">
-                ${item.date ? `<span class="gallery-item-date">${item.date}</span>` : ''}
-              </div>
               <div class="gallery-zoom-button" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="11" cy="11" r="7"></circle>
@@ -559,7 +553,6 @@ function renderActiveLightboxItem() {
     let metaParts = [];
     if (item.category) metaParts.push(item.category);
     metaParts.push(`Photo ${currentLightboxIndex + 1} of ${activeLightboxItems.length}`);
-    if (item.date) metaParts.push(item.date);
     metaEl.textContent = metaParts.join(' • ');
   }
 
