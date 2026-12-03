@@ -1372,30 +1372,30 @@ body {
   pointer-events: none;
 }
 
-/* Ambient Gradient Overlay */
+/* Subtle Ambient Overlay (No Photo Explanations) */
 .gallery-item-overlay {
   position: absolute;
   inset: 0;
   z-index: 2;
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.15) 0%,
-    transparent 35%,
-    rgba(7, 16, 12, 0.88) 100%
+    rgba(0, 0, 0, 0.08) 0%,
+    transparent 45%,
+    rgba(7, 16, 12, 0.45) 100%
   );
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  padding: 1.25rem;
+  padding: 1rem 1.15rem;
   transition: background 0.3s ease;
 }
 
 .gallery-item-card:hover .gallery-item-overlay {
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.2) 0%,
-    rgba(7, 16, 12, 0.2) 30%,
-    rgba(7, 16, 12, 0.94) 100%
+    rgba(0, 0, 0, 0.12) 0%,
+    rgba(7, 16, 12, 0.08) 40%,
+    rgba(7, 16, 12, 0.58) 100%
   );
 }
 

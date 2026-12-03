@@ -48,13 +48,12 @@ function renderGalleryItems(grid, items) {
   }
 
   grid.innerHTML = items.map((item, idx) => `
-    <article class="gallery-item-card" data-idx="${idx}" tabindex="0" role="button" aria-label="View photo: ${item.title || item.category}">
+    <article class="gallery-item-card" data-idx="${idx}" tabindex="0" role="button" aria-label="View ${item.category || 'gallery'} photo">
       <div class="gallery-item-thumb-wrapper">
-        <img class="gallery-item-thumb" src="${item.file}" alt="${item.alt || item.title || 'Green Horizon photo'}" loading="lazy" decoding="async">
+        <img class="gallery-item-thumb" src="${item.file}" alt="${item.category ? `${item.category} photo` : 'Green Horizon photo'}" loading="lazy" decoding="async">
         <span class="gallery-item-badge">${item.category}</span>
         <div class="gallery-item-overlay">
           <div class="gallery-item-overlay-content">
-            <h3 class="gallery-item-title">${item.title || item.category}</h3>
             ${item.date ? `<span class="gallery-item-date">${item.date}</span>` : ''}
           </div>
           <div class="gallery-zoom-button" aria-hidden="true">
@@ -150,13 +149,12 @@ function initHomepageGalleryStrip() {
       // Pick latest 6-8 photos
       const previewItems = items.slice(0, 8);
       strip.innerHTML = previewItems.map((item, idx) => `
-        <article class="gallery-item-card" data-idx="${idx}" tabindex="0" role="button" aria-label="View photo: ${item.title || item.category}">
+        <article class="gallery-item-card" data-idx="${idx}" tabindex="0" role="button" aria-label="View ${item.category || 'gallery'} photo">
           <div class="gallery-item-thumb-wrapper">
-            <img class="gallery-item-thumb" src="${item.file}" alt="${item.alt || item.title || 'Green Horizon photo'}" loading="lazy" decoding="async">
+            <img class="gallery-item-thumb" src="${item.file}" alt="${item.category ? `${item.category} photo` : 'Green Horizon photo'}" loading="lazy" decoding="async">
             <span class="gallery-item-badge">${item.category}</span>
             <div class="gallery-item-overlay">
               <div class="gallery-item-overlay-content">
-                <h3 class="gallery-item-title">${item.title || item.category}</h3>
                 ${item.date ? `<span class="gallery-item-date">${item.date}</span>` : ''}
               </div>
               <div class="gallery-zoom-button" aria-hidden="true">
@@ -548,13 +546,14 @@ function renderActiveLightboxItem() {
 
   if (imgEl) {
     imgEl.src = item.file || item.image;
-    imgEl.alt = item.alt || item.title || 'Enlarged photo';
+    imgEl.alt = item.category ? `${item.category} photo` : 'Enlarged photo';
     imgEl.style.maxWidth = '1600px';
     imgEl.style.maxHeight = '78vh';
     imgEl.style.objectFit = 'contain';
   }
   if (capEl) {
-    capEl.textContent = item.title || item.category || '';
+    capEl.textContent = '';
+    capEl.style.display = 'none';
   }
   if (metaEl) {
     let metaParts = [];
