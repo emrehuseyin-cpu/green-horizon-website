@@ -39,14 +39,14 @@
   "result_2_documentaries": {
     "badge": "Result 2 • Media Series",
     "title": "Youth Climate Campaign Documentary Series",
-    "subtitle": "Three short awareness films filmed, narrated, and produced by youth teams in Germany, Romania, and Türkiye.",
+    "subtitle": "Three short awareness films filmed, narrated, and produced by youth workers from Germany, Romania, and Türkiye.",
     "films": [
       {
         "id": "film-1",
         "country": "Germany",
         "duration": "31 seconds",
         "title": "Reduce & Reconnect: Aerial Perspectives & Youth Eco-Action",
-        "description": "Prepared and published by the German youth team during the Training Course in Brașov, Romania. Participants combined aerial drone footage with digital messages ('REDUCE') to advocate for conscious consumption and youth-led climate responsibility.",
+        "description": "Prepared and published by German youth workers during the Training Course in Brașov, Romania. Participants combined aerial drone footage with digital messages ('REDUCE') to advocate for conscious consumption and youth-led climate responsibility.",
         "video_src": "assets/video/campaign-germany.mp4",
         "poster": "assets/video/poster-germany.jpg"
       },
@@ -55,7 +55,7 @@
         "country": "Romania",
         "duration": "54 seconds",
         "title": "Stop Water Contamination: Aerial Guardians of Carpathian Valleys",
-        "description": "Prepared and published by the Romanian youth team during the Training Course in Brașov, Romania. The video pairs sweeping canopy views with an urgent on-camera call to safeguard freshwater reserves and stop water contamination.",
+        "description": "Prepared and published by Romanian youth workers during the Training Course in Brașov, Romania. The video pairs sweeping canopy views with an urgent on-camera call to safeguard freshwater reserves and stop water contamination.",
         "video_src": "assets/video/campaign-romania.mp4",
         "poster": "assets/video/poster-romania.jpg"
       },
@@ -64,7 +64,7 @@
         "country": "Türkiye",
         "duration": "67 seconds",
         "title": "Stop Plastic Waste: Youth Recycling & Circular Action",
-        "description": "Prepared and published by the Turkish youth team (IESA) during the Training Course in Brașov, Romania. Filmed in dynamic social reel format with aerial canopy sweeps and grassroots signs ('RECYCLE', 'STOP PLASTIC WASTE') to mobilize youth for circular waste management.",
+        "description": "Prepared and published by Turkish youth workers (IESA) during the Training Course in Brașov, Romania. Filmed in dynamic social reel format with aerial canopy sweeps and grassroots signs ('RECYCLE', 'STOP PLASTIC WASTE') to mobilize youth for circular waste management.",
         "video_src": "assets/video/campaign-turkiye.mp4",
         "poster": "assets/video/poster-turkiye.jpg"
       }
